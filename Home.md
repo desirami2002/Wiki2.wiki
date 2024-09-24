@@ -1,0 +1,3 @@
+Welcome to the Group-2 Wiki Project! 
+
+This project takes you on a journey through the history of mathematics, from the early development of algebra to the evolution of Hindu-Arabic numerals. You'll explore how the Arab world played a huge role in preserving Greek mathematical knowledge and dive into the contributions of the Baghdad School during the Islamic Golden Age. The project wraps up with a look at the factors that led to the eventual decline of this vibrant intellectual era. Follow the pages below in order to get the most out of this exploration!
