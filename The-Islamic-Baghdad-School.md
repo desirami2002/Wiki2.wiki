@@ -1,5 +1,9 @@
-##The House of Wisdom##
+# **The House of Wisdom**
 The House of Wisdom played a central role during the [Islamic Golden Age](https://islamichistory.org/islamic-golden-age/) (8th to 13th centuries), becoming a hub of knowledge and scholarship.
+
+![image](https://github.com/user-attachments/assets/41b7ca9e-84f5-4c97-ad03-5f71bbda38d1)
+
+_Image from_ [Khan Academy](https://www.khanacademy.org/humanities/world-history/medieval-times/cross-cultural-diffusion-of-knowledge/a/the-golden-age-of-islam)
 
 ## Historical Context and Foundation
 The House of Wisdom (Bayt al-Hikma) was established in Baghdad under the Abbasid Caliphate, especially flourishing during the reign of Caliph Al-Ma'mun (813–833 CE). It was founded to translate, study, and preserve knowledge from across the ancient world.
