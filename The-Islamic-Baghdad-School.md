@@ -27,7 +27,8 @@ The House of Wisdom was not just a place for Muslim scholars but also for those 
 The Baghdad School started to decline due to political instability and invasions, most notably the Mongol invasion in 1258, which led to the destruction of the House of Wisdom and many of its invaluable texts. However, the legacy of the knowledge preserved and produced during this period continued to influence both the Islamic world and Europe.
 
 Impact on Europe: Many Arabic works were translated into Latin, contributing to the Renaissance and the eventual rise of scientific thought in Europe .
- Hyperlinks to add:
+ 
+## Hyperlinks to add:
 [House of Wisdom (Baghdad)](https://en.wikipedia.org/wiki/House_of_Wisdom) – Overview of the Baghdad School’s significance during the Islamic Golden Age.
 [Al-Khwarizmi](https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi) – Key figure in the development of algebra and contributions from the House of Wisdom.
 [Islamic Golden Age](https://en.wikipedia.org/wiki/Islamic_Golden_Age) – Detailed exploration of the intellectual and scientific achievements of the era.
