@@ -1,2 +1,2 @@
 # Introduction
-In the 19th century the Muslim mathematician, astronomer, and geographer Al-Khwarizmi Al-Jabr wrote about his work on Algebra. A Latin translation of this book became known to the Europeans; this book they saw was named "Al-Jabr". Eventually the Arabic word changed from "Aj-Jabr" to "Algebra", a very common word many of us use today or have studied before. 
+In the 9th century the Muslim mathematician, astronomer, and geographer Al-Khwarizmi Al-Jabr wrote about his work on Algebra. A Latin translation of this book became known to the Europeans; this book they saw was named "Al-Jabr". Eventually the Arabic word changed from "Aj-Jabr" to "Algebra", a very common word many of us use today or have studied before. 
