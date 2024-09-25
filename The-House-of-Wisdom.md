@@ -1,7 +1,7 @@
-# **The Islamic Baghdad School** 
+ **The Islamic Baghdad School** 
 The House of Wisdom was central during the [Islamic Golden Age](https://islamichistory.org/islamic-golden-age/) (8th to 13th centuries)
 
-##Historical Context and Foundation
+## Historical Context and Foundation
 The House of Wisdom [(Bayt al-Hikma)](https://www.britannica.com/place/Bayt-al-Hikmah) was established in Baghdad under the Abbasid Caliphate, especially flourishing during the reign of Caliph Al-Ma'mun (813–833 CE). It was founded to translate, study, and preserve knowledge from across the ancient world.
 
 Foundation: The school was founded in the 8th century under the caliph Harun al-Rashid, but it reached its peak under Al-Ma'mun .
