@@ -1,10 +1,10 @@
-
+# How the Arab World preserved Greek Mathematics
+## Introduction
 Ironically, as Europe encountered the “Dark Ages” from the fifth century to the fifteenth century AD, the Islamic World thrived in their Golden Era. From the eighth century to the thirteenth century AD, the Islamic Golden Age was a remarkable time for exploration because of the boom of arithmetic, geometry, literature, and astronomy. Many discoveries during this time are still relevant to the mathematics we use today. One of the most valuable contributions of this period was the creation of algebra, which derived from the House of Wisdom.
 
 The House of Wisdom, also known as the Grand Library of Baghdad, was founded by one of the rulers of Baghdad, Caliph al-Rashid, in the early ninth century. Al-Rashid’s son, Caliph al-Ma’mun, had a dream where Aristotle appeared in all his glory. After this dream, Al-Ma’mun was eager to translate as many Greek manuscripts as he could. To achieve this goal, he instructed scholars to translate Greek, Hindu, Syriac-Persian, and Hebrew philosophical, mathematical, and scientific texts to Arabic. Translating these texts allowed the scholars to study and learn the wonders of Greek mathematics.
 
 Sadly, the House of Wisdom was destroyed by the Mongol invasion of Baghdad in 1258. Due to the Mongols throwing the books of the House of Wisdom into the Tigris River, the majority of the mathematical essays the scholars translated and created were destroyed. Luckily, the contents of the texts were able to be studied by Europeans because of the translation of Greek texts to Arabic before it was destroyed and the major developments of algebra by Al-Khwarizmi and geometry by Thabit ibn Qurra. This allowed mathematics to continue to be learned and discovered to this day. 
 
-# 1
-## 2
-### 3
+## Conclusion
+## References
