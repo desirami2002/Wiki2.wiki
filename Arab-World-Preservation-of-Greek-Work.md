@@ -1,4 +1,4 @@
-# How the Arab World preserved Greek Mathematics
+# How the Arab World Preserved Greek Mathematics
 ## Introduction
 Ironically, as Europe encountered the “Dark Ages” from the fifth century to the fifteenth century AD, the Islamic World thrived in their Golden Era. From the eighth century to the thirteenth century AD, the Islamic Golden Age was a remarkable time for exploration because of the boom of arithmetic, geometry, literature, and astronomy. Many discoveries during this time are still relevant to the mathematics we use today. One of the most valuable contributions of this period was the creation of algebra, which derived from the House of Wisdom.
 
