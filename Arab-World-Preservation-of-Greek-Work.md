@@ -11,3 +11,4 @@ Sadly, the House of Wisdom was destroyed by the Mongol invasion of Baghdad in 12
 
 ## Conclusion
 ## References
+Macron, M. H. (n.d.). Chapter 7: Contributions in the sciences and Mathematics. Arab Americans and Their Communities of Cleveland. https://pressbooks.ulib.csuohio.edu/arab-americans-and-their-communities-of-cleveland/chapter/chapter-7-contributions-in-the-sciences-and-mathematics/ 
