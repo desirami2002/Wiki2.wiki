@@ -3,13 +3,17 @@
 Ironically, as Europe encountered the “Dark Ages” from the fifth century to the fifteenth century AD, the Islamic World thrived in their Golden Era. From the eighth century to the thirteenth century AD, the Islamic Golden Age was a remarkable time for exploration because of the boom of arithmetic, geometry, literature, and astronomy. Many discoveries during this time are still relevant to today's mathematics. One of the most valuable contributions of this period was the creation of algebra, which derived from the House of Wisdom.
 
 ## The House of Wisdom
-The House of Wisdom, also known as the **Grand Library of Baghdad**, was founded by one of the rulers of Baghdad, Caliph al-Rashid, in the early ninth century. Al-Rashid’s son, Caliph **al-Ma’mun**, had a dream where Aristotle appeared in all his glory. After this dream, Al-Ma’mun was eager to translate as many Greek manuscripts as he could. To achieve this goal, he instructed scholars to translate Greek, Hindu, Syriac, and Persian philosophical, mathematical, and scientific texts to Arabic. **_Euclid’s Elements_** and **_Archimedes’ Sphere and Cylinder and Measurement of the Circle_** were some of the first Greek texts to be translated. Translating these texts allowed the scholars to study and learn the wonders of Greek mathematics.
+The House of Wisdom, also known as the **Grand Library of Baghdad**, was founded by one of the rulers of Baghdad, _Caliph al-Rashid_, in the early ninth century. Al-Rashid’s son, **_Caliph al-Ma’mun_**, had a dream where _Aristotle_ appeared in all his glory. After this dream, _Al-Ma’mun_ was eager to translate as many Greek manuscripts as he could. To achieve this goal, he instructed scholars to translate Greek, Hindu, Syriac, and Persian philosophical, mathematical, and scientific texts to Arabic. **_Euclid’s Elements_** and **_Archimedes’ Sphere and Cylinder and Measurement of the Circle_** were some of the first Greek texts to be translated. Translating these texts allowed the scholars to study and learn the wonders of Greek mathematics.
 
-![image](https://github.com/user-attachments/assets/40787b03-ddd9-4f7e-a3f1-fc5d7fb272d2)
+![image](https://github.com/user-attachments/assets/88287083-449c-4ac1-bc8c-f9734dfd49a0)
+> Here is an illustration of the House of Wisdom in all its glory. Many acknowledge the Grand Library of Baghdad to be one of the greatest libraries in history. 
 
 
 ## Hindu-Arabic Numerals
-The Hindu-Arabic Numerals originated from the Indian numerals between the sixth or seventh century AD. They were represented as a set of 10 symbols, which are 1, 2, 3, 4, 5, 6, 7, 8, 9, and 0. This number system was used as a decimal position and base-ten number system. Al-Khwarizmi, a Muslim Mathematician, wrote a book named Algorithmi de numero indorum, which recognized the remarkable Indian numeral system and developed the system into the Hindu-Arabic Numerals. His book popularized the Hindu-Arabic Numerals and the use of zero as a number, not just a placeholder. 
+The Hindu-Arabic Numerals originated from the Indian numerals between the sixth and seventh century AD. They were represented as a set of ten symbols, which are 1, 2, 3, 4, 5, 6, 7, 8, 9, and 0. This number system was used as a **decimal position** and base-ten number system. _**Al-Khwarizmi**_, a Muslim Mathematician, wrote a book named _Algorithmi de numero indorum_, which recognized the remarkable Indian numeral system and developed the system into the Hindu-Arabic Numerals. His book popularized the Hindu-Arabic Numerals and the use of zero as a number, not just a placeholder. 
+
+![image](https://github.com/user-attachments/assets/c6c33baf-c1bb-419a-bff3-e5a7198b61ed)
+> This image shows how the Indian Numerals developed into the Hindu-Arabic Numerals. Throughout these variations, minor adjustments to the appearance of the numbers occurred but all these developments still contained similarities to the original Indian Numerals. Eventually, these ten symbols appear identical to the ones we currently use today. 
 
 ## Early Developments of Algebra
 ## Geometry
