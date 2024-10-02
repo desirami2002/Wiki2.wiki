@@ -30,6 +30,8 @@ Islamic mathematics. (n.d.). https://csames.illinois.edu/system/files/2020-12/Is
 
 Joseph, G. G. (2011). The Crest of the Peacock: Non-European Roots of Mathematics (3rd ed.). Princeton University Press. 
 
+Lippman, D., & Abert, R. (n.d.). Mathematics for the liberal arts. Lumen Learning. https://courses.lumenlearning.com/waymakermath4libarts/chapter/the-hindu-arabic-number-system/ 
+
 Macron, M. H. (n.d.). Chapter 7: Contributions in the sciences and Mathematics. Arab Americans and Their Communities of Cleveland. https://pressbooks.ulib.csuohio.edu/arab-americans-and-their-communities-of-cleveland/chapter/chapter-7-contributions-in-the-sciences-and-mathematics/ 
 
 Wichmann, A. (2024, April 19). How ancient greek knowledge was saved by the islamic golden age. GreekReporter.com. https://greekreporter.com/2024/04/19/how-scholars-islamic-golden-age-saved-ancient-greek-knowledge/ 
