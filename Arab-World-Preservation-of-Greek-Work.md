@@ -7,7 +7,10 @@ Ironically, as Europe encountered the “Dark Ages” from the fifth century to 
 ## The House of Wisdom
 The House of Wisdom, also known as the **Grand Library of Baghdad**, was founded by one of the rulers of Baghdad, _Caliph al-Rashid_, in the early ninth century. Al-Rashid’s son, **_Caliph al-Ma’mun_**, had a dream where _Aristotle_ appeared in all his glory. After this dream, _Al-Ma’mun_ was eager to translate as many Greek manuscripts as he could. To achieve this goal, he instructed scholars to translate Greek, Hindu, Syriac, and Persian philosophical, mathematical, and scientific texts to Arabic. **_Euclid’s Elements_** and **_Archimedes’ Sphere and Cylinder and Measurement of the Circle_** were some of the first Greek texts to be translated. Translating these texts allowed the scholars to study and learn the wonders of Greek mathematics.
 
-![image](https://github.com/user-attachments/assets/88287083-449c-4ac1-bc8c-f9734dfd49a0)
+![image](https://media.islamicity.org/wp-content/uploads/2020/09/house-wisdom-05.jpg)
+
+[House of Wisdom Illustration](https://media.islamicity.org/wp-content/uploads/2020/09/house-wisdom-05.jpg)
+
 > Here is an illustration of the House of Wisdom in all its glory. Many acknowledge the Grand Library of Baghdad to be one of the greatest libraries in history. 
 
 During the process of translating Greek texts to Arabic, the scholars of the House of Wisdom were inspired to create their own discoveries using the foundational knowledge presented to them by the Greeks. Thus, The House of Wisdom became a library for creating new advancements, not just translating old text. Their contagious desire spread like wildfire. We will discuss some of the remarkable findings that were found in the House of Wisdom, such as the growth of Hindu-Arabic Numerals, Early Developments of Algebra, and Building Blocks of Geometry.
@@ -16,7 +19,10 @@ During the process of translating Greek texts to Arabic, the scholars of the Hou
 ## Hindu-Arabic Numerals
 The Hindu-Arabic Numerals originated from the Indian numerals between the sixth and seventh century AD. They were represented as a set of ten symbols, which are 1, 2, 3, 4, 5, 6, 7, 8, 9, and 0. This number system was used as a **decimal position** and base-ten number system. _**Al-Khwarizmi**_, a Muslim Mathematician, wrote a book named _Algorithmi de numero indorum_, which recognized the remarkable Indian numeral system and developed the system into the Hindu-Arabic Numerals. His book popularized the Hindu-Arabic Numerals and the use of zero as a number, not just a placeholder. 
 
-![image](https://github.com/user-attachments/assets/c6c33baf-c1bb-419a-bff3-e5a7198b61ed)
+![image](https://s3-us-west-2.amazonaws.com/courses-images-archive-read-only/wp-content/uploads/sites/282/2016/01/20155209/Fig5_1_19.png)
+
+[Progression of Hindu-Arabic Numerals Diagram](https://s3-us-west-2.amazonaws.com/courses-images-archive-read-only/wp-content/uploads/sites/282/2016/01/20155209/Fig5_1_19.png)
+
 > This image shows how the Indian Numerals developed into the Hindu-Arabic Numerals. Throughout these variations, minor adjustments to the appearance of the numbers occurred but all these developments still contained similarities to the original Indian Numerals. Eventually, these ten symbols appear identical to the ones we currently use today. 
 
 
