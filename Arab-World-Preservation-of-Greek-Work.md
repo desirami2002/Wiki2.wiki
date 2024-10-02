@@ -7,6 +7,7 @@ The House of Wisdom, also known as the **Grand Library of Baghdad**, was founded
 
 ![image](https://github.com/user-attachments/assets/40787b03-ddd9-4f7e-a3f1-fc5d7fb272d2)
 
+
 ## Hindu-Arabic Numerals
 The Hindu-Arabic Numerals originated from the Indian numerals between the sixth or seventh century AD. They were represented as a set of 10 symbols, which are 1, 2, 3, 4, 5, 6, 7, 8, 9, and 0. This number system was used as a decimal position and base-ten number system. Al-Khwarizmi, a Muslim Mathematician, wrote a book named Algorithmi de numero indorum, which recognized the remarkable Indian numeral system and developed the system into the Hindu-Arabic Numerals. His book popularized the Hindu-Arabic Numerals and the use of zero as a number, not just a placeholder. 
 
