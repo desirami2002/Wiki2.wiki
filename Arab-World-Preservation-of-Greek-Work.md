@@ -20,7 +20,7 @@ The Hindu-Arabic Numerals originated from the Indian numerals between the sixth 
 > This image shows how the Indian Numerals developed into the Hindu-Arabic Numerals. Throughout these variations, minor adjustments to the appearance of the numbers occurred but all these developments still contained similarities to the original Indian Numerals. Eventually, these ten symbols appear identical to the ones we currently use today. 
 
 
-## Early Developments of Algebra and Geometry
+## Early Developments of Algebra
 ## Building Blocks of Geometry
 
 
