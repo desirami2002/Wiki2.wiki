@@ -1,1 +1,2 @@
 # Abu Hamid Al-Ghazali
+One of the most influential people who caused the decay of Mulsim mathematics and sciences is Abu Hamid Al-Ghazali. Al-Ghazali was born on July 5, 1057, in Iran and died on December 19, 1111. He was very against the ideas of philosophy and philosophers because of the ideas they teach. He was against those ideas because they would teach us to innovate, discover, change, and question. He believed those ideas went against Islamic teachings and would drive Muslims to become less devoted. 
