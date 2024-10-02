@@ -1,12 +1,16 @@
 # How the Arab World Preserved Greek Mathematics
+
 ## Introduction
 Ironically, as Europe encountered the “Dark Ages” from the fifth century to the fifteenth century AD, the Islamic World thrived in their Golden Era. From the eighth century to the thirteenth century AD, the Islamic Golden Age was a remarkable time for exploration because of the boom of arithmetic, geometry, literature, and astronomy. Many discoveries during this time are still relevant to today's mathematics. One of the most valuable contributions of this period was the creation of algebra, which derived from the House of Wisdom.
+
 
 ## The House of Wisdom
 The House of Wisdom, also known as the **Grand Library of Baghdad**, was founded by one of the rulers of Baghdad, _Caliph al-Rashid_, in the early ninth century. Al-Rashid’s son, **_Caliph al-Ma’mun_**, had a dream where _Aristotle_ appeared in all his glory. After this dream, _Al-Ma’mun_ was eager to translate as many Greek manuscripts as he could. To achieve this goal, he instructed scholars to translate Greek, Hindu, Syriac, and Persian philosophical, mathematical, and scientific texts to Arabic. **_Euclid’s Elements_** and **_Archimedes’ Sphere and Cylinder and Measurement of the Circle_** were some of the first Greek texts to be translated. Translating these texts allowed the scholars to study and learn the wonders of Greek mathematics.
 
 ![image](https://github.com/user-attachments/assets/88287083-449c-4ac1-bc8c-f9734dfd49a0)
 > Here is an illustration of the House of Wisdom in all its glory. Many acknowledge the Grand Library of Baghdad to be one of the greatest libraries in history. 
+
+During the process of translating Greek texts to Arabic, the scholars of the House of Wisdom were inspired to create their own discoveries using the foundational knowledge presented to them by the Greeks. Thus, The House of Wisdom became a library for creating new advancements, not just translating old text. Their contagious desire spread like wildfire. We will discuss some of the remarkable findings that were found in the House of Wisdom, such as the growth of Hindu-Arabic Numerals, Early Developments of Algebra, and Building Blocks of Geometry.
 
 
 ## Hindu-Arabic Numerals
@@ -15,8 +19,9 @@ The Hindu-Arabic Numerals originated from the Indian numerals between the sixth 
 ![image](https://github.com/user-attachments/assets/c6c33baf-c1bb-419a-bff3-e5a7198b61ed)
 > This image shows how the Indian Numerals developed into the Hindu-Arabic Numerals. Throughout these variations, minor adjustments to the appearance of the numbers occurred but all these developments still contained similarities to the original Indian Numerals. Eventually, these ten symbols appear identical to the ones we currently use today. 
 
-## Early Developments of Algebra
-## Geometry
+
+## Early Developments of Algebra and Geometry
+## Building Blocks of Geometry
 
 
 ## Conclusion
