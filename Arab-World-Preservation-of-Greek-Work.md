@@ -15,6 +15,8 @@ The Hindu-Arabic Numerals originated from the Indian numerals between the sixth 
 
 
 ## Conclusion
+Sadly, the House of Wisdom was destroyed by the Mongol invasion of Baghdad in 1258. Due to the Mongols burning or throwing the books of the House of Wisdom into the Tigris River, the majority of the mathematical essays the scholars translated and created were destroyed. Luckily, that would not be the end of the development of mathematics. In other regions, like Spain, translated the Arabic translation of Greek text into other languages, such as Latin. This allowed Greek mathematics to be preserved and valued by a new audience. At the end of the Dark Ages, Europeans would use these Latin translations to establish their own developments in mathematics. Since Europeans were not focused on educational efforts during the Dark Ages, they began to create ‘new’ advancements that were already established and developed by the scholars in the House of Wisdom. This allowed mathematics to continue to be developed after the Mongol Invasion. Due to the efforts of the Islamic people, current students have an opportunity to learn Greek mathematics in school and mathematicians can continue to discover new aspects of mathematics by building on top of the foundation the Greeks created. If not for these translation efforts by the Islamic people, many valuable theorems and discoveries could have been completely forgotten. Thus, mathematics would not be as it is today.
+
 ## References
 
 Abdul-Aziz Algeriani, A., & Mohadi, M. (2024, July 1). Baghdad: The House of Wisdom (Bayt al-Hikmah). IslamiCity. https://www.islamicity.org/60008/baghdad-the-house-of-wisdom-bayt-al-hikmah/ 
