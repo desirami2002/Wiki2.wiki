@@ -45,6 +45,9 @@ The Baghdad School started to decline due to political instability and invasions
 
 Impact on Europe: Many Arabic works were translated into Latin, contributing to the Renaissance and the eventual rise of scientific thought in Europe .
  
+## Summary
+The Islamic School of Baghdad, especially during the Abbasid Caliphate, was an important center for learning where scholars studied and developed many subjects like math, astronomy, medicine, and philosophy. They translated old Greek, Persian, and Indian texts into Arabic, keeping this knowledge alive and adding new ideas. Mathematicians like Al-Khwarizmi helped make important advances in algebra and other areas of math. This sharing of knowledge and ideas made Baghdad a key place for learning during the Islamic Golden Age, and its influence lasted for centuries, even reaching Europe later on.
+
 ## Works Cited:
 _DigiVatLib_. (n.d.). https://digi.vatlib.it/view/MSS_Barb.gr.182 
 
