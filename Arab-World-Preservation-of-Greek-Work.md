@@ -9,7 +9,7 @@ The House of Wisdom, also known as the **Grand Library of Baghdad**, was founded
 
 ![image](https://media.islamicity.org/wp-content/uploads/2020/09/house-wisdom-05.jpg)
 
-[House of Wisdom Illustration](https://media.islamicity.org/wp-content/uploads/2020/09/house-wisdom-05.jpg)
+[House of Wisdom Illustration](https://www.islamicity.org/60008/baghdad-the-house-of-wisdom-bayt-al-hikmah/)
 
 > Here is an illustration of the House of Wisdom in all its glory. Many acknowledge the Grand Library of Baghdad to be one of the greatest libraries in history. 
 
@@ -21,7 +21,7 @@ The Hindu-Arabic Numerals originated from the Indian numerals between the sixth 
 
 ![image](https://s3-us-west-2.amazonaws.com/courses-images-archive-read-only/wp-content/uploads/sites/282/2016/01/20155209/Fig5_1_19.png)
 
-[Progression of Hindu-Arabic Numerals Diagram](https://s3-us-west-2.amazonaws.com/courses-images-archive-read-only/wp-content/uploads/sites/282/2016/01/20155209/Fig5_1_19.png)
+[Progression of Hindu-Arabic Numerals Diagram](https://courses.lumenlearning.com/waymakermath4libarts/chapter/the-hindu-arabic-number-system/)
 
 > This image shows how the Indian Numerals developed into the Hindu-Arabic Numerals. Throughout these variations, minor adjustments to the appearance of the numbers occurred but all these developments still contained similarities to the original Indian Numerals. Eventually, these ten symbols appear identical to the ones we currently use today. 
 
