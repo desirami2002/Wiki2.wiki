@@ -51,10 +51,10 @@ The Islamic School of Baghdad, especially during the Abbasid Caliphate, was an i
 ## Works Cited:
 _DigiVatLib_. (n.d.). https://digi.vatlib.it/view/MSS_Barb.gr.182 
 
-_Encyclopædia Britannica, inc_. (2024, August 9). Bayt al-Hikmah. Encyclopædia Britannica. https://www.britannica.com/place/Bayt-al-Hikmah 
+Encyclopædia Britannica, inc. (2024, August 9). _Bayt al-Hikmah_. Encyclopædia Britannica. https://www.britannica.com/place/Bayt-al-Hikmah 
 
-_Internet Encyclopedia of Philosophy_. Internet encyclopedia of philosophy. (n.d.). https://iep.utm.edu/ancient-greek-philosophy/#H2 
+Internet Encyclopedia of Philosophy. _Internet encyclopedia of philosophy_. (n.d.). https://iep.utm.edu/ancient-greek-philosophy/#H2 
 
-_Islamic Golden Age_. Islamic History. (n.d.). https://islamichistory.org/islamic-golden-age/ 
+Islamic Golden Age. _Islamic History_. (n.d.). https://islamichistory.org/islamic-golden-age/ 
 
-_Khan Academy_. (n.d.). The Golden Age of Islam. Khan Academy. https://www.khanacademy.org/humanities/world-history/medieval-times/cross-cultural-diffusion-of-knowledge/a/the-golden-age-of-islam 
+Khan Academy. (n.d.). _The Golden Age of Islam_. Khan Academy. https://www.khanacademy.org/humanities/world-history/medieval-times/cross-cultural-diffusion-of-knowledge/a/the-golden-age-of-islam 
