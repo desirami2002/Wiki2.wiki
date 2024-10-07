@@ -3,7 +3,7 @@ The House of Wisdom played a central role during the [Islamic Golden Age](https:
 
 ![image](https://github.com/user-attachments/assets/41b7ca9e-84f5-4c97-ad03-5f71bbda38d1)
 
-_Image from_ [Khan Academy](https://www.khanacademy.org/humanities/world-history/medieval-times/cross-cultural-diffusion-of-knowledge/a/the-golden-age-of-islam)
+Scholars at an Abbasid library _Image from_ [Khan Academy](https://www.khanacademy.org/humanities/world-history/medieval-times/cross-cultural-diffusion-of-knowledge/a/the-golden-age-of-islam)
 
 ## Historical Context and Foundation
 The House of Wisdom (Bayt al-Hikma) was established in Baghdad under the Abbasid Caliphate, especially flourishing during the reign of Caliph Al-Ma'mun (813–833 CE). It was founded to translate, study, and preserve knowledge from across the ancient world.
@@ -21,8 +21,21 @@ Medicine: Scholars such as Al-Razi and Ibn Sina (Avicenna) wrote important medic
 ## Preservation and Translation of Greek Works
 One of the most significant contributions of the Baghdad School was the preservation and translation of Greek philosophical and scientific works. These translations were essential in transmitting ancient knowledge to the Islamic world, and later, to medieval Europe.
 
-Greek Philosophy: Aristotle's works, as well as writings by Plato, Euclid, and Galen, were translated into Arabic, which preserved these classical ideas during a period when much of Europe was experiencing intellectual decline .
-Translation Movement: The translation of Greek texts into Arabic was led by scholars like Hunayn ibn Ishaq and Thabit ibn Qurra, ensuring that foundational knowledge was passed down .
+![image](https://github.com/user-attachments/assets/55cfca62-d14a-4c88-8441-c7fa1672eb5d)
+
+An 11th century Greek manuscript of Plutarch’s How to benefit from enemies: one of hundreds of thousands of examples of direct reception. _Image from_ Vatican Library, [MS Barb. gr. 182](https://digi.vatlib.it/view/MSS_Barb.gr.182)) 
+
+**Greek Philosophy**
+Aristotle's works, as well as writings by Plato, Euclid, and Galen, were translated into Arabic, which preserved these classical ideas during a period when much of Europe was experiencing intellectual decline .
+
+**Translation Movement**
+The translation of Greek texts into Arabic was led by scholars like Hunayn ibn Ishaq and Thabit ibn Qurra, ensuring that foundational knowledge was passed down.
+
+Among the most significant translations were:
+
+ * Aristotle's works on logic, metaphysics, ethics, and natural philosophy, which became key texts for Muslim scholars.
+ * [Plato's](https://iep.utm.edu/ancient-greek-philosophy/#H2) dialogues, although less systematically studied than Aristotle, were still influential.
+ * Neoplatonism, especially through thinkers like Plotinus and Proclus, contributed to Islamic mysticism (Sufism) and philosophical debates.
 
 ## Intellectual Collaboration
 The House of Wisdom was not just a place for Muslim scholars but also for those of various religions, including Christians and Jews. It fostered collaboration across cultures, which helped integrate diverse ideas and further intellectual progress .
@@ -32,8 +45,8 @@ The Baghdad School started to decline due to political instability and invasions
 
 Impact on Europe: Many Arabic works were translated into Latin, contributing to the Renaissance and the eventual rise of scientific thought in Europe .
  
-## Hyperlinks to add:
-[House of Wisdom (Baghdad)](https://en.wikipedia.org/wiki/House_of_Wisdom) – Overview of the Baghdad School’s significance during the Islamic Golden Age.
-[Al-Khwarizmi](https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi) – Key figure in the development of algebra and contributions from the House of Wisdom.
-[Islamic Golden Age](https://en.wikipedia.org/wiki/Islamic_Golden_Age) – Detailed exploration of the intellectual and scientific achievements of the era.
-[Al-Ma'mun](https://en.wikipedia.org/wiki/Al-Ma%27mun) – Abbasid Caliph under whose reign the House of Wisdom flourished.
+## Works Cited:
+DigiVatLib. (n.d.). https://digi.vatlib.it/view/MSS_Barb.gr.182 
+Internet Encyclopedia of Philosophy. Internet encyclopedia of philosophy. (n.d.). https://iep.utm.edu/ancient-greek-philosophy/#H2 
+Islamic Golden Age. Islamic History. (n.d.). https://islamichistory.org/islamic-golden-age/ 
+Khan Academy. (n.d.). The Golden Age of Islam. Khan Academy. https://www.khanacademy.org/humanities/world-history/medieval-times/cross-cultural-diffusion-of-knowledge/a/the-golden-age-of-islam 
