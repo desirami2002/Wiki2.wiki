@@ -47,6 +47,11 @@ Impact on Europe: Many Arabic works were translated into Latin, contributing to 
  
 ## Works Cited:
 DigiVatLib. (n.d.). https://digi.vatlib.it/view/MSS_Barb.gr.182 
+
+Encyclopædia Britannica, inc. (2024, August 9). Bayt al-Hikmah. Encyclopædia Britannica. https://www.britannica.com/place/Bayt-al-Hikmah 
+
 Internet Encyclopedia of Philosophy. Internet encyclopedia of philosophy. (n.d.). https://iep.utm.edu/ancient-greek-philosophy/#H2 
+
 Islamic Golden Age. Islamic History. (n.d.). https://islamichistory.org/islamic-golden-age/ 
+
 Khan Academy. (n.d.). The Golden Age of Islam. Khan Academy. https://www.khanacademy.org/humanities/world-history/medieval-times/cross-cultural-diffusion-of-knowledge/a/the-golden-age-of-islam 
