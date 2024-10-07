@@ -9,5 +9,6 @@ Algebra started off as a complex math which began through the Indians and Chines
 
 ## How Chinese worked math problems:
 ![image](https://github.com/user-attachments/assets/f0c76642-4c7e-405d-82e9-1c6218205228)
+### how
 
 Due to this complexity of math, Al-Jabr created a more general way of analyzing problems through Algebra. He first started off with a book called, Kitab Al-Mukhtasar FiḤisab Al-Jabr Wal Muqabalah," which meant, The Book of summary in the Process of Calculation for Compulsion and Equation. This book provided solutions for linear and quadratic equations while including abstract mathematical language which is often used worldwide now. 
